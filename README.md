@@ -17,7 +17,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://github.com/ayushchouhan07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="rishipatel83" height="30" width="40" /></a>
+<a href="https://github.com/ayushchouhan07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="ayushchouhan07" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/linkedin.com/in/rishikurmi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/rishikurmi" height="30" width="40" /></a>
 <a href="https://instagram.com/rishipatel83_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rishipatel83_" height="30" width="40" /></a>
 <a href="https://twitter.com/rishipatel83_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="rishipatel83_" height="30" width="40" /></a>
@@ -32,17 +32,17 @@
 -->
 
 <!--## 🏆 GitHub Trophies-->
-![](https://github-profile-trophy.vercel.app/?username=rishipatel83&theme=dark&no-frame=false&no-bg=false&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=ayushchouhan07&theme=dark&no-frame=false&no-bg=false&margin-w=4)
 
 # 📊 GitHub Stats:
 
 <div align="center">
 
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rishipatel83&theme=radical">
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rishipatel83&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rishipatel83&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rishipatel83&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rishipatel83&theme=radical&utcOffset=8">
+<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayushchouhan07&theme=radical">
+<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayushchouhan07&theme=radical">
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ayushchouhan07&theme=radical">
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ayushchouhan07&theme=radical">
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ayushchouhan07&theme=radical&utcOffset=8">
 <!--<img height="169em" src="https://github-readme-stats.vercel.app/api?username=rishipatel83&theme=radical&hide_border=false&include_all_commits=false&count_private=false">-->
 </div>
 
